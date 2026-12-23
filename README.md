@@ -5,8 +5,7 @@ Affiliation: Department of Structural and Geotechnical Engineering, Széchenyi I
 Academic Advisor: Dr. Muayad Habashneh
 
 Thesis Document
-
-• Full B.Sc. Thesis (PDF) — Size Optimization of Steel Trusses with Verification in AXISVM (Széchenyi István University, 2026)
+Final B.Sc. Thesis(2026).pdf — Size Optimization of Steel Trusses with Verification in AXISVM (Széchenyi István University, 2026)
 
 Overview
 
